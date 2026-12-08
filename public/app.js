@@ -1,5 +1,5 @@
 const NAMES = {
-  bot: ['discord bot', '/download /convert /optimize'],
+  bot: ['discord bot', '/download /convert'],
   workers: ['media workers', ''],
   web: ['web.gronka.dev', 'the download page'],
   api: ['api.gronka.dev', 'public api'],
